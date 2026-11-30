@@ -1,0 +1,38 @@
+*{box-sizing:border-box}
+:root{--navy:#09245f;--blue:#087ee8;--green:#08b83f;--pale:#effaff}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--navy);background:linear-gradient(180deg,#eaf8ff 0%,#fff 72%)}
+.page{width:min(100%,720px);margin:0 auto;padding:18px 18px 28px;overflow:hidden}
+.online-pill{width:max-content;max-width:100%;margin:0 auto 20px;padding:13px 22px;border-radius:40px;background:#e2ffe9;color:#08752d;font-size:clamp(15px,3.6vw,22px);font-weight:800;display:flex;align-items:center;gap:12px;box-shadow:0 8px 22px #9bd7ef55}
+.dot{width:16px;height:16px;border-radius:50%;background:#12c85a;display:inline-block;flex:none}
+.hero{text-align:center}
+.portrait-ring{width:clamp(170px,43vw,250px);aspect-ratio:1;margin:0 auto 15px;padding:9px;border:7px solid #13a9ed;border-radius:50%;background:white;box-shadow:0 8px 24px #159bd733}
+.portrait-ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+h1{font-size:clamp(32px,8vw,58px);line-height:1.05;margin:12px 0;color:var(--navy);font-weight:900}
+h1 span{color:#087ee8}
+.ribbon{display:inline-block;background:#f52222;color:#fff;padding:8px 34px;border-radius:8px;font-size:clamp(25px,6vw,40px);font-weight:900;font-style:italic;transform:rotate(-1deg);margin:4px 0 15px}
+.job-panel{display:flex;align-items:center;justify-content:space-around;gap:8px;padding:16px 10px;border-radius:22px;background:linear-gradient(110deg,#092a79,#087ee8);color:white;box-shadow:0 8px 18px #087ee833}
+.job-panel strong,.job-panel b{display:block;font-size:clamp(21px,5vw,34px);line-height:1.12}
+.job-panel b{color:#ffeb00}
+.job-icon{font-size:clamp(35px,9vw,62px)}
+.india{font-size:clamp(34px,8vw,55px)}
+.intro{font-size:clamp(15px,3.8vw,20px);font-weight:700;color:#52627e;margin:16px 0 20px}
+.whatsapp-button{display:flex;align-items:center;gap:14px;text-decoration:none;color:white;background:linear-gradient(110deg,#06b936,#008d32);border:4px solid #83ffc0;border-radius:32px;padding:16px 18px;margin:18px 0 22px;box-shadow:0 8px 24px #00b94c44;transition:transform .18s,filter .18s}
+.whatsapp-button:hover{filter:brightness(1.06);transform:translateY(-2px)}
+.wa-icon{width:62px;height:62px;border-radius:50%;background:white;color:#08a83a;display:grid;place-items:center;font-size:38px;font-weight:900;flex:none}
+.button-copy{display:flex;flex-direction:column;gap:5px;min-width:0}
+.button-copy strong{font-size:clamp(17px,4.2vw,27px);line-height:1.12}
+.button-copy small{font-size:clamp(12px,3vw,16px);overflow-wrap:anywhere}
+.arrow{font-size:40px;margin-left:auto}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0}
+.feature{min-width:0;text-align:center;background:#fff;border:1px solid #dcecff;border-radius:20px;padding:17px 7px;box-shadow:0 6px 20px #0a38720d}
+.feature span{display:block;font-size:30px;margin-bottom:8px}
+.feature strong,.feature small{display:block}
+.feature strong{font-size:clamp(13px,3.2vw,18px);color:#0871d6}
+.feature small{font-size:clamp(10px,2.7vw,14px);color:#333;margin-top:4px}
+.offer{text-align:center;padding:20px 14px 18px}
+.offer h2{font-size:clamp(25px,6vw,38px);line-height:1.12;margin:8px 0;color:var(--navy)}
+.offer p{font-size:clamp(15px,3.7vw,20px);color:#687080;font-weight:700}
+.advance{margin:18px 0 12px;padding:15px 12px;background:#fff0c9;color:#e84d11;border-radius:40px;font-size:clamp(19px,4.8vw,30px);font-weight:900}
+.disclaimer{display:block;color:#666;font-size:12px;line-height:1.5;max-width:580px;margin:0 auto}
+footer{text-align:center;color:#71809b;font-weight:700;margin-top:16px}
+@media(max-width:380px){.page{padding:14px 12px}.features{gap:6px}.feature{padding:13px 4px}.whatsapp-button{gap:9px;padding:13px}.wa-icon{width:52px;height:52px;font-size:32px}}
