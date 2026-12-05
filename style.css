@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; }
+html { min-height: 100%; background: #000; }
+body {
+  margin: 0; min-height: 100vh; padding: 34px 18px;
+  display: flex; justify-content: center; align-items: center;
+  background: radial-gradient(ellipse at center, #001116 0%, #000 72%);
+  color: #f5f7f8;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.page-card {
+  width: min(100%, 870px); padding: 36px 34px 42px;
+  border: 3px solid #00d8f5; border-radius: 78px;
+  background: #000b0f; box-shadow: 0 0 35px rgba(0, 216, 245, .12);
+  text-align: center;
+}
+.profile-ring {
+  width: 230px; height: 230px; margin: 0 auto 42px; padding: 7px;
+  border: 5px solid #00d8f5; border-radius: 50%;
+  box-shadow: 0 0 28px rgba(0, 216, 245, .8);
+  overflow: hidden;
+}
+.profile-photo { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
+h1 { margin: 0 0 38px; font-size: clamp(29px, 5vw, 46px); letter-spacing: 2px; }
+.topics { max-width: 690px; margin: 0 auto; text-align: left; }
+.topic {
+  min-height: 82px; display: flex; align-items: center; gap: 26px;
+  padding: 14px 0; border-bottom: 1px solid #1a282d;
+  color: #c9cdd0; font-size: clamp(17px, 2.8vw, 28px);
+}
+.topic:last-child { border-bottom: 0; }
+.topic-icon { width: 48px; flex: 0 0 48px; text-align: center; font-size: 34px; }
+.intro { margin: 42px 0 26px; color: #d5d8da; font-size: clamp(17px, 2.5vw, 25px); line-height: 1.5; }
+.telegram-btn {
+  display: flex; justify-content: center; align-items: center;
+  min-height: 94px; width: 100%; padding: 18px;
+  border-radius: 60px; color: #fff; text-decoration: none;
+  background: linear-gradient(105deg, #05c8ed 0%, #8a35f7 100%);
+  font-size: clamp(22px, 3.5vw, 34px); font-weight: 700;
+  transition: transform .18s ease, filter .18s ease;
+  box-shadow: 0 10px 28px rgba(0, 190, 245, .22);
+}
+.telegram-btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+.telegram-btn:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
+.quote { margin: 30px 0 42px; color: #c4c7c9; font-size: clamp(17px, 2.5vw, 25px); line-height: 1.7; }
+.agency {
+  padding: 18px 12px; border: 1px solid #005064; border-radius: 28px;
+  color: #999da0; font-size: clamp(15px, 2.3vw, 22px);
+}
+.agency strong { color: #00d8f5; }
+footer { margin-top: 26px; color: #555b5e; font-size: 15px; line-height: 1.5; }
+.footer-links { display: flex; justify-content: center; gap: 8px; }
+.footer-links a { color: #62696d; text-decoration: none; }
+.footer-links a:hover { color: #00d8f5; }
+footer p { margin: 0; }
+@media (max-width: 600px) {
+  body { padding: 16px 10px; align-items: flex-start; }
+  .page-card { padding: 28px 18px 30px; border-radius: 48px; border-width: 2px; }
+  .profile-ring { width: 190px; height: 190px; margin-bottom: 30px; }
+  .topic { min-height: 72px; gap: 14px; }
+  .topic-icon { width: 38px; flex-basis: 38px; font-size: 29px; }
+  .telegram-btn { min-height: 76px; }
+}
